@@ -1,5 +1,7 @@
 # Changelog
 
+## [1.117.13](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Fsemantic-release-config-v1.117.12...%24%7Bnpm.name%7D-v1.117.13) (2026-11-30)
+
 ## [1.117.12](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Fsemantic-release-config-v1.117.11...%24%7Bnpm.name%7D-v1.117.12) (2026-11-30)
 
 ## [1.117.11](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Fsemantic-release-config-v1.117.10...%24%7Bnpm.name%7D-v1.117.11) (2026-11-24)
