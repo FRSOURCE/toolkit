@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.86.8](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Feslint-config-v1.86.7...%24%7Bnpm.name%7D-v1.86.8) (2026-12-07)
+
+### Bug Fixes
+
+* **deps:** update linters ([#361](https://github.com/FRSOURCE/toolkit/issues/361)) ([13854e2](https://github.com/FRSOURCE/toolkit/commit/13854e24138f7413f8cd0d9c365f9a124b3aa3a9))
+
 ## [1.86.7](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Feslint-config-v1.86.6...%24%7Bnpm.name%7D-v1.86.7) (2026-11-24)
 
 ### Bug Fixes
