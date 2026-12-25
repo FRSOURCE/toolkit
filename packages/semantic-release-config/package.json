@@ -30,7 +30,7 @@
     "prettier": "^3.2.5",
     "release-it": "21.3.0",
     "semantic-release": "26.0.3",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "peerDependencies": {
     "semantic-release": ">= 24"
