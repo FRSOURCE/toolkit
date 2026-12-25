@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.60.6](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Frelease-it-config-v1.60.5...%24%7Bnpm.name%7D-v1.60.6) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** update all minor dependency bump ([#362](https://github.com/FRSOURCE/toolkit/issues/362)) ([fd2cb74](https://github.com/FRSOURCE/toolkit/commit/fd2cb740bd05676b4c90e58d3161d98efecad39f))
+
 ## [1.60.5](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Frelease-it-config-v1.60.4...%24%7Bnpm.name%7D-v1.60.5) (2026-11-24)
 
 ### Bug Fixes
