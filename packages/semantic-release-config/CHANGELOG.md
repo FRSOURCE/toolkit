@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.117.16](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Fsemantic-release-config-v1.117.15...%24%7Bnpm.name%7D-v1.117.16) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** update semantic-release monorepo ([#357](https://github.com/FRSOURCE/toolkit/issues/357)) ([75d1889](https://github.com/FRSOURCE/toolkit/commit/75d1889bf74df03e9dabbfda8564e31223cea37b))
+
 ## [1.117.15](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Fsemantic-release-config-v1.117.14...%24%7Bnpm.name%7D-v1.117.15) (2026-12-25)
 
 ### Bug Fixes
