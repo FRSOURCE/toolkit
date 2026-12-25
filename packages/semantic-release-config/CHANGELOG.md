@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.117.15](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Fsemantic-release-config-v1.117.14...%24%7Bnpm.name%7D-v1.117.15) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** update all minor dependency bump ([#362](https://github.com/FRSOURCE/toolkit/issues/362)) ([fd2cb74](https://github.com/FRSOURCE/toolkit/commit/fd2cb740bd05676b4c90e58d3161d98efecad39f))
+
 ## [1.117.14](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Fsemantic-release-config-v1.117.13...%24%7Bnpm.name%7D-v1.117.14) (2026-12-14)
 
 ## [1.117.13](https://github.com/FRSOURCE/toolkit/compare/%40frsource%2Fsemantic-release-config-v1.117.12...%24%7Bnpm.name%7D-v1.117.13) (2026-11-30)
